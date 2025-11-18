@@ -1,0 +1,16 @@
+{
+  "name": "saintvortex-relay-server",
+  "version": "1.0.0",
+  "description": "Servidor relay para SaintVortex VPN - fallback cuando P2P falla",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["vpn", "relay", "p2p", "nat-traversal"],
+  "author": "SaintVortex",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "dependencies": {}
+}
